@@ -1,0 +1,4 @@
+tier,Districts,Weeks,Total_Cases,Mean_Weekly,Std_Weekly,Outbreak_Rate,Mean_Rainfall,Mean_Temp
+source,8,886,"529,848",74.75,130.0,25.0%,42.41,25.91
+target,6,886,"39,615",7.45,16.88,23.0%,32.32,26.83
+validation,11,886,"850,503",87.27,1012.98,24.0%,36.38,26.89

@@ -1,0 +1,11 @@
+2026-05-09 16:39:46,359  INFO      ============================================================
+2026-05-09 16:39:46,360  INFO      DengueTransfer-LK  |  GitHub Dataset Parser
+2026-05-09 16:39:46,360  INFO      Input: data/raw/dengue_raw_from_rda.csv
+2026-05-09 16:39:46,360  INFO      ============================================================
+2026-05-09 16:39:46,361  INFO      Detected separator: ','
+2026-05-09 16:39:46,402  INFO      Raw file loaded: (25766, 6)  columns: ['year', 'week', 'start_date', 'end_date', 'district', 'cases']
+2026-05-09 16:39:46,406  INFO      Unique districts in raw data (26): ['Ampara', 'Anuradhapura', 'Badulla', 'Batticaloa', 'Colombo', 'Galle', 'Gampaha', 'Hambanthota', 'Jaffna', 'Kalmune', 'Kalutara', 'Kandy', 'Kegalle', 'Kilinochchi', 'Kurunegala', 'Mannar', 'Matale', 'Matara', 'Monaragala', 'Mullaitivu', 'NuwaraEliya', 'Polonnaruwa', 'Puttalam', 'Ratnapura', 'Trincomalee', 'Vavuniya']
+2026-05-09 16:39:46,431  INFO      Merged Kalmune into Ampara: 25766 -> 24775 rows
+2026-05-09 16:39:46,437  INFO      Parsed start_date with format: %m/%d/%Y
+2026-05-09 16:39:46,471  INFO      Filtered to 2009-2025: dropped 2625 rows
+2026-05-09 16:39:46,478  INFO      Outbreak labels added. Overall rate: 24.3%

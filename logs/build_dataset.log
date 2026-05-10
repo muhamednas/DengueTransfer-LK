@@ -1,0 +1,42 @@
+2026-05-09 13:53:08,034  INFO      ============================================================
+2026-05-09 13:53:08,034  INFO      DengueTransfer-LK  |  Dataset Builder
+2026-05-09 13:53:08,035  INFO      ============================================================
+2026-05-09 13:53:08,035  ERROR     Dengue panel not found: D:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\data\interim\dengue_panel_weekly.csv
+2026-05-09 13:53:08,036  ERROR     Run: python fetch_dengue.py  (or supply dengue_weekly_manual.csv)
+2026-05-09 16:40:00,436  INFO      ============================================================
+2026-05-09 16:40:00,436  INFO      DengueTransfer-LK  |  Dataset Builder
+2026-05-09 16:40:00,436  INFO      ============================================================
+2026-05-09 16:40:00,625  INFO      Climate panel loaded: (22200, 67)  |  Districts: 25
+2026-05-09 16:40:00,656  INFO      Dengue panel loaded: (22150, 7)  |  Districts: 25
+2026-05-09 16:40:00,671  INFO      Merged dataset: (0, 69)
+2026-05-09 16:40:00,680  INFO      Added temporal features: year, week_of_year, cyclical encoding, monsoon flags
+2026-05-09 16:40:00,682  INFO      Added static district features: population density, area, latitude
+2026-05-09 16:40:00,688  INFO      Added case lag features: [1, 2, 3, 4, 6, 8, 10, 12] weeks + rolling stats
+2026-05-09 16:40:00,690  INFO      Dropped 0 rows with NaN in key columns
+2026-05-09 16:40:00,708  INFO      Normalised 86 features using stats from 'source' tier
+2026-05-09 16:40:00,744  INFO      All EDA stats exported to D:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\data\final\eda_stats
+2026-05-09 16:40:00,745  INFO      DATASET BUILD COMPLETE
+2026-05-09 16:40:00,746  INFO      Final shape:          (0, 97)
+2026-05-09 16:40:00,746  INFO      Features:             97 columns
+2026-05-09 16:40:00,746  INFO      Source districts:     0
+2026-05-09 16:40:00,747  INFO      Target districts:     0
+2026-05-09 16:40:00,747  INFO      Validation districts: 0
+2026-05-09 16:40:00,747  INFO      Overall outbreak rate:nan%
+2026-05-09 17:41:34,305  INFO      ============================================================
+2026-05-09 17:41:34,305  INFO      DengueTransfer-LK  |  Dataset Builder
+2026-05-09 17:41:34,305  INFO      ============================================================
+2026-05-09 17:41:34,493  INFO      Climate panel loaded: (22200, 67)  |  Districts: 25
+2026-05-09 17:41:34,523  INFO      Dengue panel loaded: (22150, 7)  |  Districts: 25
+2026-05-09 17:41:34,538  INFO      Merged dataset: (22150, 69)
+2026-05-09 17:41:34,560  INFO      Added temporal features: year, week_of_year, cyclical encoding, monsoon flags
+2026-05-09 17:41:34,574  INFO      Added static district features: population density, area, latitude
+2026-05-09 17:41:34,643  INFO      Added case lag features: [1, 2, 3, 4, 6, 8, 10, 12] weeks + rolling stats
+2026-05-09 17:41:34,645  INFO      Dropped 0 rows with NaN in key columns
+2026-05-09 17:41:34,686  INFO      Normalised 86 features using stats from 'source' tier
+2026-05-09 17:41:39,975  INFO      DATASET BUILD COMPLETE
+2026-05-09 17:41:39,975  INFO      Final shape:          (22150, 97)
+2026-05-09 17:41:39,975  INFO      Features:             97 columns
+2026-05-09 17:41:39,979  INFO      Source districts:     8
+2026-05-09 17:41:39,982  INFO      Target districts:     6
+2026-05-09 17:41:39,987  INFO      Validation districts: 11
+2026-05-09 17:41:39,987  INFO      Overall outbreak rate:24.3%

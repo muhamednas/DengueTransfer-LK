@@ -1,0 +1,51 @@
+2026-05-09 13:52:56,740  INFO      ============================================================
+2026-05-09 13:52:56,740  INFO      DengueTransfer-LK  |  Census & Shapefile Fetcher
+2026-05-09 13:52:56,740  INFO      ============================================================
+2026-05-09 13:52:56,741  INFO      Building census static features table...
+2026-05-09 13:52:56,757  INFO      DISTRICT STATIC FEATURES SUMMARY
+2026-05-09 13:52:56,761  INFO      
+SOURCE districts (8):
+2026-05-09 13:52:56,761  INFO        Population density range: 364 – 3750 persons/km²
+2026-05-09 13:52:56,762  INFO        Urbanisation range:       6.3% – 51.7%
+2026-05-09 13:52:56,762  INFO        Elevation range:          7 – 487 m
+2026-05-09 13:52:56,762  INFO        Districts: Colombo, Galle, Gampaha, Kalutara, Kandy, Kegalle, Kurunegala, Ratnapura
+2026-05-09 13:52:56,763  INFO      
+TARGET districts (6):
+2026-05-09 13:52:56,763  INFO        Population density range: 37 – 312 persons/km²
+2026-05-09 13:52:56,763  INFO        Urbanisation range:       2.4% – 15.4%
+2026-05-09 13:52:56,763  INFO        Elevation range:          7 – 705 m
+2026-05-09 13:52:56,764  INFO        Districts: Badulla, Kilinochchi, Mannar, Moneragala, Mullaitivu, Vavuniya
+2026-05-09 13:52:56,765  INFO      
+VALIDATION districts (11):
+2026-05-09 13:52:56,765  INFO        Population density range: 130 – 701 persons/km²
+2026-05-09 13:52:56,766  INFO        Urbanisation range:       5.3% – 21.5%
+2026-05-09 13:52:56,766  INFO        Elevation range:          7 – 1880 m
+2026-05-09 13:52:56,766  INFO        Districts: Ampara, Anuradhapura, Batticaloa, Hambantota, Jaffna, Matale, Matara, Nuwara Eliya, Polonnaruwa, Puttalam, Trincomalee
+2026-05-09 13:52:56,768  INFO      KEY INSIGHT FOR PAPER:
+Source districts are 5–85× more densely populated than target districts.
+This density gradient is the main driver of the transfer gap we aim to bridge.
+2026-05-09 13:52:56,770  INFO      Fetching district shapefile from GADM...
+2026-05-09 13:52:56,770  INFO      Downloading GADM Level-2 shapefile for Sri Lanka...
+2026-05-09 13:52:56,770  INFO      URL: https://geodata.ucdavis.edu/gadm/gadm4.1/shp/gadm41_LKA_shp.zip
+2026-05-09 13:52:56,775  ERROR     Failed to download shapefile: HTTPSConnectionPool(host='geodata.ucdavis.edu', port=443): Max retries exceeded with url: /gadm/gadm4.1/shp/gadm41_LKA_shp.zip (Caused by NameResolutionError("HTTPSConnection(host='geodata.ucdavis.edu', port=443): Failed to resolve 'geodata.ucdavis.edu' ([Errno 11001] getaddrinfo failed)"))
+2026-05-09 13:52:56,788  WARNING   Shapefile download failed (likely network restriction in sandbox).
+Run this script on your local machine — it will work there.
+2026-05-09 13:52:56,788  INFO      Done.
+2026-05-09 16:31:50,422  INFO      ============================================================
+2026-05-09 16:31:50,423  INFO      DengueTransfer-LK  |  Census & Shapefile Fetcher
+2026-05-09 16:31:50,423  INFO      ============================================================
+2026-05-09 16:31:50,423  INFO      Fetching district shapefile from GADM...
+2026-05-09 16:31:50,423  INFO      Downloading GADM Level-2 shapefile for Sri Lanka...
+2026-05-09 16:31:50,424  INFO      URL: https://geodata.ucdavis.edu/gadm/gadm4.1/shp/gadm41_LKA_shp.zip
+2026-05-09 16:31:51,478  INFO      File size: 4.5 MB
+2026-05-09 16:31:54,208  INFO      Shapefiles found: ['gadm41_LKA_0.shp', 'gadm41_LKA_1.shp', 'gadm41_LKA_2.shp']
+2026-05-09 16:31:54,210  INFO      Level-2 shapefile base: gadm41_LKA_2
+2026-05-09 16:31:54,210  INFO      Shapefile valid. .shp size: 5204.0 KB
+2026-05-09 16:31:54,210  INFO      
+To load in your analysis notebook:
+  import geopandas as gpd
+  gdf = gpd.read_file('D:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\data\raw\shapefiles\gadm41_LKA_shp\gadm41_LKA_2.shp')
+  # Filter to district level (NAME_2 column = district names)
+  districts_gdf = gdf[gdf['NAME_2'].isin(list(DISTRICTS.keys()))]
+
+2026-05-09 16:31:54,211  INFO      Done.

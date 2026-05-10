@@ -1,0 +1,209 @@
+2026-05-10 08:39:12,901  INFO     ============================================================
+2026-05-10 08:39:12,901  INFO     DengueTransfer-LK  |  Tier C: Transfer Learning LSTM
+2026-05-10 08:39:12,901  INFO     Device: cpu | Fast: False | Load pretrained: False
+2026-05-10 08:39:12,901  INFO     ============================================================
+2026-05-10 08:39:12,901  INFO     Loading dataset...
+2026-05-10 08:39:13,222  INFO     Features: 24/24 available
+2026-05-10 08:39:13,331  INFO     Loaded: (22150, 98) | 25 districts
+2026-05-10 08:39:13,335  INFO     Tiers: {'source': 8, 'target': 6, 'validation': 11}
+2026-05-10 08:39:13,335  INFO     
+============================================================
+2026-05-10 08:39:13,335  INFO     PHASE 1 — PRETRAINING on SOURCE districts
+2026-05-10 08:39:13,335  INFO     ============================================================
+2026-05-10 08:39:13,594  INFO       Colombo: 707 sequences
+2026-05-10 08:39:13,777  INFO       Galle: 707 sequences
+2026-05-10 08:39:13,970  INFO       Gampaha: 707 sequences
+2026-05-10 08:39:14,159  INFO       Kalutara: 707 sequences
+2026-05-10 08:39:14,327  INFO       Kandy: 707 sequences
+2026-05-10 08:39:14,525  INFO       Kegalle: 707 sequences
+2026-05-10 08:39:14,709  INFO       Kurunegala: 707 sequences
+2026-05-10 08:39:14,893  INFO       Ratnapura: 707 sequences
+2026-05-10 08:39:14,893  INFO     Total pretrain sequences: 5656 from 8 districts
+2026-05-10 08:39:14,905  INFO     Model parameters: 56,385
+2026-05-10 08:39:20,837  INFO       Pretrain epoch  10/80 | train=0.1403 | val=0.5837 | lr=1.00e-03
+2026-05-10 08:39:25,119  INFO       Pretrain epoch  20/80 | train=0.0967 | val=0.5472 | lr=5.00e-04
+2026-05-10 08:39:29,472  INFO       Pretrain epoch  30/80 | train=0.0793 | val=0.5707 | lr=2.50e-04
+2026-05-10 08:39:31,687  INFO       Early stopping at epoch 35 | best val=0.5472
+2026-05-10 08:39:31,691  INFO     Pretrained weights saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm\pretrained_lstm.pth
+2026-05-10 08:39:31,691  INFO     
+[Zero-shot evaluation on target districts]
+2026-05-10 08:39:32,663  INFO     
+============================================================
+2026-05-10 08:39:32,663  INFO     PHASE 2 — FINE-TUNING on TARGET districts
+2026-05-10 08:39:32,666  INFO     ============================================================
+2026-05-10 08:39:32,670  INFO     
+  Fine-tuning: Badulla
+2026-05-10 08:39:32,701  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:32,860  INFO       Finetune-Badulla epoch  10/60 | train=0.1499 | val=0.4154 | lr=5.00e-04
+2026-05-10 08:39:32,946  INFO       Early stopping at epoch 17 | best val=0.2577
+2026-05-10 08:39:33,003  INFO         lead=1w | RMSE=21.77 | F1=0.378
+2026-05-10 08:39:33,049  INFO         lead=4w | RMSE=22.40 | F1=0.372
+2026-05-10 08:39:33,079  INFO         lead=8w | RMSE=25.92 | F1=0.321
+2026-05-10 08:39:33,128  INFO         lead=12w | RMSE=29.44 | F1=0.256
+2026-05-10 08:39:33,128  INFO     
+  Fine-tuning: Kilinochchi
+2026-05-10 08:39:33,151  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:33,294  INFO       Finetune-Kilinochchi epoch  10/60 | train=0.1346 | val=0.1891 | lr=5.00e-04
+2026-05-10 08:39:33,437  INFO       Finetune-Kilinochchi epoch  20/60 | train=0.1164 | val=0.2044 | lr=2.50e-04
+2026-05-10 08:39:33,495  INFO       Early stopping at epoch 24 | best val=0.1816
+2026-05-10 08:39:33,540  INFO         lead=1w | RMSE=6.49 | F1=0.567
+2026-05-10 08:39:33,579  INFO         lead=4w | RMSE=6.85 | F1=0.448
+2026-05-10 08:39:33,621  INFO         lead=8w | RMSE=7.76 | F1=0.310
+2026-05-10 08:39:33,662  INFO         lead=12w | RMSE=8.36 | F1=0.241
+2026-05-10 08:39:33,663  INFO     
+  Fine-tuning: Mannar
+2026-05-10 08:39:33,684  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:33,858  INFO       Finetune-Mannar epoch  10/60 | train=0.4965 | val=1.8279 | lr=2.50e-04
+2026-05-10 08:39:33,959  INFO       Early stopping at epoch 16 | best val=0.4855
+2026-05-10 08:39:34,014  INFO         lead=1w | RMSE=5.46 | F1=0.512
+2026-05-10 08:39:34,063  INFO         lead=4w | RMSE=6.52 | F1=0.405
+2026-05-10 08:39:34,112  INFO         lead=8w | RMSE=8.22 | F1=0.256
+2026-05-10 08:39:34,162  INFO         lead=12w | RMSE=9.20 | F1=0.079
+2026-05-10 08:39:34,162  INFO     
+  Fine-tuning: Moneragala
+2026-05-10 08:39:34,192  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:34,343  INFO       Finetune-Moneragala epoch  10/60 | train=0.0444 | val=0.0427 | lr=2.50e-04
+2026-05-10 08:39:34,414  INFO       Early stopping at epoch 13 | best val=0.0277
+2026-05-10 08:39:34,469  INFO         lead=1w | RMSE=21.49 | F1=0.000
+2026-05-10 08:39:34,518  INFO         lead=4w | RMSE=21.77 | F1=0.000
+2026-05-10 08:39:34,566  INFO         lead=8w | RMSE=21.91 | F1=0.000
+2026-05-10 08:39:34,614  INFO         lead=12w | RMSE=22.07 | F1=0.000
+2026-05-10 08:39:34,614  INFO     
+  Fine-tuning: Mullaitivu
+2026-05-10 08:39:34,648  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:34,789  INFO       Finetune-Mullaitivu epoch  10/60 | train=0.1216 | val=0.1664 | lr=2.50e-04
+2026-05-10 08:39:34,833  INFO       Early stopping at epoch 13 | best val=0.1185
+2026-05-10 08:39:34,863  INFO         lead=1w | RMSE=5.60 | F1=0.000
+2026-05-10 08:39:34,920  INFO         lead=4w | RMSE=5.72 | F1=0.000
+2026-05-10 08:39:34,959  INFO         lead=8w | RMSE=5.96 | F1=0.000
+2026-05-10 08:39:34,997  INFO         lead=12w | RMSE=6.05 | F1=0.000
+2026-05-10 08:39:34,997  INFO     
+  Fine-tuning: Vavuniya
+2026-05-10 08:39:35,018  INFO         Fine-tune sequences: 92
+2026-05-10 08:39:35,167  INFO       Finetune-Vavuniya epoch  10/60 | train=0.0159 | val=0.0042 | lr=5.00e-04
+2026-05-10 08:39:35,309  INFO       Finetune-Vavuniya epoch  20/60 | train=0.0126 | val=0.0048 | lr=2.50e-04
+2026-05-10 08:39:35,331  INFO       Early stopping at epoch 22 | best val=0.0042
+2026-05-10 08:39:35,386  INFO         lead=1w | RMSE=4.29 | F1=0.000
+2026-05-10 08:39:35,470  INFO         lead=4w | RMSE=4.50 | F1=0.000
+2026-05-10 08:39:35,519  INFO         lead=8w | RMSE=4.85 | F1=0.000
+2026-05-10 08:39:35,557  INFO         lead=12w | RMSE=5.07 | F1=0.000
+2026-05-10 08:39:35,579  INFO     
+[Generating figures...]
+2026-05-10 08:39:37,888  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_training_curves.png
+2026-05-10 08:39:37,888  INFO     Loaded baseline results: 72 rows
+2026-05-10 08:39:38,157  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_vs_baselines.png
+2026-05-10 08:39:39,332  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_target_predictions.png
+2026-05-10 08:39:39,352  INFO     
+============================================================
+2026-05-10 08:39:39,352  INFO     TRANSFER LSTM COMPLETE
+2026-05-10 08:39:39,353  INFO       Weights:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm/
+2026-05-10 08:39:39,353  INFO       Results:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm/results_transfer_lstm.csv
+2026-05-10 08:39:39,353  INFO       Figures:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures/lstm_*.png
+2026-05-10 08:39:39,353  INFO     ============================================================
+2026-05-10 08:48:00,603  INFO     ============================================================
+2026-05-10 08:48:00,603  INFO     DengueTransfer-LK  |  Tier C: Transfer Learning LSTM
+2026-05-10 08:48:00,603  INFO     Device: cpu | Fast: False | Load pretrained: False
+2026-05-10 08:48:00,603  INFO     ============================================================
+2026-05-10 08:48:00,603  INFO     Loading dataset...
+2026-05-10 08:48:00,850  INFO     Features: 24/24 available
+2026-05-10 08:48:00,931  INFO     Loaded: (22150, 98) | 25 districts
+2026-05-10 08:48:00,933  INFO     Tiers: {'source': 8, 'target': 6, 'validation': 11}
+2026-05-10 08:48:00,933  INFO     
+============================================================
+2026-05-10 08:48:00,933  INFO     PHASE 1 — PRETRAINING on SOURCE districts
+2026-05-10 08:48:00,933  INFO     ============================================================
+2026-05-10 08:48:01,195  INFO       Colombo: 707 sequences
+2026-05-10 08:48:01,416  INFO       Galle: 707 sequences
+2026-05-10 08:48:01,632  INFO       Gampaha: 707 sequences
+2026-05-10 08:48:01,848  INFO       Kalutara: 707 sequences
+2026-05-10 08:48:02,087  INFO       Kandy: 707 sequences
+2026-05-10 08:48:02,318  INFO       Kegalle: 707 sequences
+2026-05-10 08:48:02,588  INFO       Kurunegala: 707 sequences
+2026-05-10 08:48:02,805  INFO       Ratnapura: 707 sequences
+2026-05-10 08:48:02,805  INFO     Total pretrain sequences: 5656 from 8 districts
+2026-05-10 08:48:02,821  INFO     Model parameters: 56,385
+2026-05-10 08:48:09,822  INFO       Pretrain epoch  10/80 | train=0.2414 | val=0.6040 | lr=1.00e-03
+2026-05-10 08:48:15,399  INFO       Pretrain epoch  20/80 | train=0.2219 | val=0.5901 | lr=1.00e-03
+2026-05-10 08:48:20,966  INFO       Pretrain epoch  30/80 | train=0.1544 | val=0.5514 | lr=2.50e-04
+2026-05-10 08:48:25,946  INFO       Early stopping at epoch 39 | best val=0.4599
+2026-05-10 08:48:25,949  INFO     Pretrained weights saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm\pretrained_lstm.pth
+2026-05-10 08:48:25,950  INFO     
+[Zero-shot evaluation on target districts]
+2026-05-10 08:48:27,104  INFO     
+============================================================
+2026-05-10 08:48:27,104  INFO     PHASE 2 — FINE-TUNING on TARGET districts
+2026-05-10 08:48:27,104  INFO     ============================================================
+2026-05-10 08:48:27,104  INFO     
+  Fine-tuning: Badulla
+2026-05-10 08:48:27,140  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:27,284  INFO       Finetune-Badulla epoch  10/60 | train=0.1737 | val=0.9387 | lr=5.00e-04
+2026-05-10 08:48:27,437  INFO       Finetune-Badulla epoch  20/60 | train=0.0793 | val=0.5063 | lr=5.00e-04
+2026-05-10 08:48:27,568  INFO       Finetune-Badulla epoch  30/60 | train=0.0871 | val=0.5238 | lr=2.50e-04
+2026-05-10 08:48:27,597  INFO       Early stopping at epoch 31 | best val=0.4955
+2026-05-10 08:48:27,654  INFO         lead=1w | RMSE=21.73 | F1=0.566
+2026-05-10 08:48:27,708  INFO         lead=4w | RMSE=22.42 | F1=0.611
+2026-05-10 08:48:27,757  INFO         lead=8w | RMSE=25.36 | F1=0.370
+2026-05-10 08:48:27,806  INFO         lead=12w | RMSE=28.61 | F1=0.308
+2026-05-10 08:48:27,806  INFO     
+  Fine-tuning: Kilinochchi
+2026-05-10 08:48:27,837  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:27,995  INFO       Finetune-Kilinochchi epoch  10/60 | train=0.1056 | val=0.2526 | lr=5.00e-04
+2026-05-10 08:48:28,119  INFO       Early stopping at epoch 19 | best val=0.2470
+2026-05-10 08:48:28,170  INFO         lead=1w | RMSE=6.16 | F1=0.656
+2026-05-10 08:48:28,226  INFO         lead=4w | RMSE=6.30 | F1=0.525
+2026-05-10 08:48:28,274  INFO         lead=8w | RMSE=7.30 | F1=0.367
+2026-05-10 08:48:28,320  INFO         lead=12w | RMSE=8.18 | F1=0.267
+2026-05-10 08:48:28,320  INFO     
+  Fine-tuning: Mannar
+2026-05-10 08:48:28,355  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:28,514  INFO       Finetune-Mannar epoch  10/60 | train=0.5527 | val=0.4786 | lr=5.00e-04
+2026-05-10 08:48:28,663  INFO       Finetune-Mannar epoch  20/60 | train=0.3489 | val=0.9353 | lr=1.25e-04
+2026-05-10 08:48:28,663  INFO       Early stopping at epoch 20 | best val=0.3972
+2026-05-10 08:48:28,720  INFO         lead=1w | RMSE=5.12 | F1=0.532
+2026-05-10 08:48:28,770  INFO         lead=4w | RMSE=5.44 | F1=0.447
+2026-05-10 08:48:28,819  INFO         lead=8w | RMSE=7.16 | F1=0.263
+2026-05-10 08:48:28,864  INFO         lead=12w | RMSE=8.33 | F1=0.108
+2026-05-10 08:48:28,864  INFO     
+  Fine-tuning: Moneragala
+2026-05-10 08:48:28,898  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:29,039  INFO       Finetune-Moneragala epoch  10/60 | train=0.0460 | val=0.0461 | lr=5.00e-04
+2026-05-10 08:48:29,168  INFO       Early stopping at epoch 18 | best val=0.0350
+2026-05-10 08:48:29,221  INFO         lead=1w | RMSE=19.78 | F1=0.241
+2026-05-10 08:48:29,271  INFO         lead=4w | RMSE=19.84 | F1=0.288
+2026-05-10 08:48:29,325  INFO         lead=8w | RMSE=20.58 | F1=0.264
+2026-05-10 08:48:29,360  INFO         lead=12w | RMSE=21.40 | F1=0.224
+2026-05-10 08:48:29,360  INFO     
+  Fine-tuning: Mullaitivu
+2026-05-10 08:48:29,399  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:29,535  INFO       Finetune-Mullaitivu epoch  10/60 | train=0.0725 | val=0.1718 | lr=5.00e-04
+2026-05-10 08:48:29,668  INFO       Early stopping at epoch 19 | best val=0.1651
+2026-05-10 08:48:29,721  INFO         lead=1w | RMSE=5.52 | F1=0.091
+2026-05-10 08:48:29,780  INFO         lead=4w | RMSE=5.69 | F1=0.093
+2026-05-10 08:48:29,821  INFO         lead=8w | RMSE=5.87 | F1=0.049
+2026-05-10 08:48:29,870  INFO         lead=12w | RMSE=5.93 | F1=0.000
+2026-05-10 08:48:29,870  INFO     
+  Fine-tuning: Vavuniya
+2026-05-10 08:48:29,904  INFO         Fine-tune sequences: 92
+2026-05-10 08:48:30,123  INFO       Finetune-Vavuniya epoch  10/60 | train=0.0128 | val=0.0113 | lr=2.50e-04
+2026-05-10 08:48:30,284  INFO       Finetune-Vavuniya epoch  20/60 | train=0.0135 | val=0.0085 | lr=2.50e-04
+2026-05-10 08:48:30,428  INFO       Finetune-Vavuniya epoch  30/60 | train=0.0119 | val=0.0064 | lr=2.50e-04
+2026-05-10 08:48:30,568  INFO       Finetune-Vavuniya epoch  40/60 | train=0.0112 | val=0.0056 | lr=2.50e-04
+2026-05-10 08:48:30,732  INFO       Finetune-Vavuniya epoch  50/60 | train=0.0083 | val=0.0052 | lr=1.25e-04
+2026-05-10 08:48:30,960  INFO       Finetune-Vavuniya epoch  60/60 | train=0.0094 | val=0.0054 | lr=6.25e-05
+2026-05-10 08:48:31,014  INFO         lead=1w | RMSE=4.25 | F1=0.000
+2026-05-10 08:48:31,062  INFO         lead=4w | RMSE=4.32 | F1=0.000
+2026-05-10 08:48:31,115  INFO         lead=8w | RMSE=4.66 | F1=0.000
+2026-05-10 08:48:31,162  INFO         lead=12w | RMSE=4.97 | F1=0.000
+2026-05-10 08:48:31,190  INFO     
+[Generating figures...]
+2026-05-10 08:48:32,089  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_training_curves.png
+2026-05-10 08:48:32,094  INFO     Loaded baseline results: 72 rows
+2026-05-10 08:48:32,356  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_vs_baselines.png
+2026-05-10 08:48:33,557  INFO     Saved: d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures\lstm_target_predictions.png
+2026-05-10 08:48:33,577  INFO     
+============================================================
+2026-05-10 08:48:33,577  INFO     TRANSFER LSTM COMPLETE
+2026-05-10 08:48:33,577  INFO       Weights:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm/
+2026-05-10 08:48:33,577  INFO       Results:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\transfer_lstm/results_transfer_lstm.csv
+2026-05-10 08:48:33,577  INFO       Figures:  d:\Academic\5th Semester\Story Telling and Presntation\Assignment 2\files\dengue_pipeline\outputs\figures/lstm_*.png
+2026-05-10 08:48:33,577  INFO     ============================================================

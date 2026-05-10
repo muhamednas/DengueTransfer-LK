@@ -1,0 +1,4 @@
+tier,Mean,Std,Median,CV_%,Gap_vs_Source
+source,74.75,130.0,37.0,173.9,1.0x
+target,7.45,16.88,2.0,226.6,10.0x
+validation,87.27,1012.98,10.0,1160.7,0.9x

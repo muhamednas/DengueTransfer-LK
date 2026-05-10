@@ -1,0 +1,226 @@
+2026-05-09 07:04:18,045  INFO      ============================================================
+2026-05-09 07:04:18,045  INFO      DengueTransfer-LK  |  Climate Data Fetcher
+2026-05-09 07:04:18,046  INFO      Date range:   2009–2025
+2026-05-09 07:04:18,046  INFO      Districts:    25 configured
+2026-05-09 07:04:18,047  INFO      Parameters:   PRECTOTCORR, T2M_MAX, T2M_MIN, T2M, RH2M, WS2M, ALLSKY_SFC_SW_DWN
+2026-05-09 07:04:18,047  INFO      Lag windows:  [1, 2, 3, 4, 6, 8, 10, 12] weeks
+2026-05-09 07:04:18,048  INFO      ============================================================
+2026-05-09 07:04:18,054  INFO        Fetching Colombo (6.9271, 79.8612)  2009–2025
+2026-05-09 07:04:23,962  INFO        Colombo: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:04:26,097  INFO        Fetching Gampaha (7.0916, 80.0089)  2009–2025
+2026-05-09 07:04:31,870  INFO        Gampaha: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:04:33,992  INFO        Fetching Kalutara (6.5854, 79.9607)  2009–2025
+2026-05-09 07:04:39,367  INFO        Kalutara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:04:41,491  INFO        Fetching Kandy (7.2906, 80.6337)  2009–2025
+2026-05-09 07:04:48,135  INFO        Kandy: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:04:50,302  INFO        Fetching Galle (6.0535, 80.2210)  2009–2025
+2026-05-09 07:04:56,578  INFO        Galle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:04:58,718  INFO        Fetching Kurunegala (7.4867, 80.3647)  2009–2025
+2026-05-09 07:05:07,027  INFO        Kurunegala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:05:09,271  INFO        Fetching Ratnapura (6.6828, 80.4125)  2009–2025
+2026-05-09 07:05:16,974  INFO        Ratnapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:05:19,209  INFO        Fetching Kegalle (7.2513, 80.3464)  2009–2025
+2026-05-09 07:05:27,796  INFO        Kegalle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:05:30,084  INFO        Fetching Mullaitivu (9.2672, 80.8142)  2009–2025
+2026-05-09 07:05:38,674  INFO        Mullaitivu: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:05:40,918  INFO        Fetching Mannar (8.9764, 79.9024)  2009–2025
+2026-05-09 07:05:48,964  INFO        Mannar: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:05:51,237  INFO        Fetching Kilinochchi (9.3803, 80.3770)  2009–2025
+2026-05-09 07:05:59,546  INFO        Kilinochchi: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:01,794  INFO        Fetching Vavuniya (8.7514, 80.4964)  2009–2025
+2026-05-09 07:06:10,131  INFO        Vavuniya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:12,322  INFO        Fetching Moneragala (6.8728, 81.3464)  2009–2025
+2026-05-09 07:06:20,364  INFO        Moneragala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:22,669  INFO        Fetching Badulla (6.9934, 81.0550)  2009–2025
+2026-05-09 07:06:31,047  INFO        Badulla: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:33,249  INFO        Fetching Ampara (7.2992, 81.6747)  2009–2025
+2026-05-09 07:06:41,890  INFO        Ampara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:44,145  INFO        Fetching Trincomalee (8.5874, 81.2152)  2009–2025
+2026-05-09 07:06:52,332  INFO        Trincomalee: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:06:54,607  INFO        Fetching Batticaloa (7.7170, 81.6924)  2009–2025
+2026-05-09 07:07:03,335  INFO        Batticaloa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:05,591  INFO        Fetching Anuradhapura (8.3114, 80.4037)  2009–2025
+2026-05-09 07:07:13,114  INFO        Anuradhapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:15,399  INFO        Fetching Polonnaruwa (7.9403, 81.0188)  2009–2025
+2026-05-09 07:07:23,534  INFO        Polonnaruwa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:25,792  INFO        Fetching Puttalam (8.0362, 79.8283)  2009–2025
+2026-05-09 07:07:34,016  INFO        Puttalam: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:36,249  INFO        Fetching Nuwara Eliya (6.9497, 80.7891)  2009–2025
+2026-05-09 07:07:44,091  INFO        Nuwara Eliya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:46,322  INFO        Fetching Matale (7.4675, 80.6234)  2009–2025
+2026-05-09 07:07:53,892  INFO        Matale: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:07:56,159  INFO        Fetching Hambantota (6.1241, 81.1185)  2009–2025
+2026-05-09 07:08:04,509  INFO        Hambantota: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:08:06,753  INFO        Fetching Matara (5.9549, 80.5550)  2009–2025
+2026-05-09 07:08:14,572  INFO        Matara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:08:16,770  INFO        Fetching Jaffna (9.6615, 80.0255)  2009–2025
+2026-05-09 07:08:25,111  INFO        Jaffna: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:08:29,679  INFO      Shape: (22200, 67)  |  Districts: 25
+2026-05-09 07:08:29,722  INFO      No remaining NaN values after interpolation.
+2026-05-09 07:08:30,547  INFO      ============================================================
+2026-05-09 07:08:30,548  INFO      DengueTransfer-LK  |  Climate Data Fetcher
+2026-05-09 07:08:30,548  INFO      Date range:   2009–2025
+2026-05-09 07:08:30,548  INFO      Districts:    25 configured
+2026-05-09 07:08:30,548  INFO      Parameters:   PRECTOTCORR, T2M_MAX, T2M_MIN, T2M, RH2M, WS2M, ALLSKY_SFC_SW_DWN
+2026-05-09 07:08:30,549  INFO      Lag windows:  [1, 2, 3, 4, 6, 8, 10, 12] weeks
+2026-05-09 07:08:30,549  INFO      ============================================================
+2026-05-09 07:08:30,556  INFO        Skipping Colombo (already processed, --resume active)
+2026-05-09 07:08:30,573  INFO        Skipping Gampaha (already processed, --resume active)
+2026-05-09 07:08:30,588  INFO        Skipping Kalutara (already processed, --resume active)
+2026-05-09 07:08:30,599  INFO        Skipping Kandy (already processed, --resume active)
+2026-05-09 07:08:30,612  INFO        Skipping Galle (already processed, --resume active)
+2026-05-09 07:08:30,625  INFO        Skipping Kurunegala (already processed, --resume active)
+2026-05-09 07:08:30,639  INFO        Skipping Ratnapura (already processed, --resume active)
+2026-05-09 07:08:30,650  INFO        Skipping Kegalle (already processed, --resume active)
+2026-05-09 07:08:30,663  INFO        Skipping Mullaitivu (already processed, --resume active)
+2026-05-09 07:08:30,677  INFO        Skipping Mannar (already processed, --resume active)
+2026-05-09 07:08:30,689  INFO        Skipping Kilinochchi (already processed, --resume active)
+2026-05-09 07:08:30,703  INFO        Skipping Vavuniya (already processed, --resume active)
+2026-05-09 07:08:30,715  INFO        Skipping Moneragala (already processed, --resume active)
+2026-05-09 07:08:30,728  INFO        Skipping Badulla (already processed, --resume active)
+2026-05-09 07:08:30,741  INFO        Skipping Ampara (already processed, --resume active)
+2026-05-09 07:08:30,751  INFO        Skipping Trincomalee (already processed, --resume active)
+2026-05-09 07:08:30,764  INFO        Skipping Batticaloa (already processed, --resume active)
+2026-05-09 07:08:30,777  INFO        Skipping Anuradhapura (already processed, --resume active)
+2026-05-09 07:08:30,790  INFO        Skipping Polonnaruwa (already processed, --resume active)
+2026-05-09 07:08:30,801  INFO        Skipping Puttalam (already processed, --resume active)
+2026-05-09 07:08:30,812  INFO        Skipping Nuwara Eliya (already processed, --resume active)
+2026-05-09 07:08:30,825  INFO        Skipping Matale (already processed, --resume active)
+2026-05-09 07:08:30,836  INFO        Skipping Hambantota (already processed, --resume active)
+2026-05-09 07:08:30,848  INFO        Skipping Matara (already processed, --resume active)
+2026-05-09 07:08:30,861  INFO        Skipping Jaffna (already processed, --resume active)
+2026-05-09 07:08:32,034  INFO      Shape: (22200, 67)  |  Districts: 25
+2026-05-09 07:08:32,048  INFO      No remaining NaN values after interpolation.
+2026-05-09 07:08:32,713  INFO      ============================================================
+2026-05-09 07:08:32,713  INFO      DengueTransfer-LK  |  Climate Data Fetcher
+2026-05-09 07:08:32,714  INFO      Date range:   2009–2025
+2026-05-09 07:08:32,714  INFO      Districts:    25 configured
+2026-05-09 07:08:32,714  INFO      Parameters:   PRECTOTCORR, T2M_MAX, T2M_MIN, T2M, RH2M, WS2M, ALLSKY_SFC_SW_DWN
+2026-05-09 07:08:32,714  INFO      Lag windows:  [1, 2, 3, 4, 6, 8, 10, 12] weeks
+2026-05-09 07:08:32,714  INFO      ============================================================
+2026-05-09 07:08:32,722  INFO        Fetching Colombo (6.9271, 79.8612)  2009–2025
+2026-05-09 07:08:40,570  INFO        Colombo: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:08:42,790  INFO        Fetching Gampaha (7.0916, 80.0089)  2009–2025
+2026-05-09 07:08:51,129  INFO        Gampaha: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:08:53,363  INFO        Fetching Kandy (7.2906, 80.6337)  2009–2025
+2026-05-09 07:09:01,799  INFO        Kandy: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 07:09:04,338  INFO      Shape: (2664, 67)  |  Districts: 3
+2026-05-09 07:09:04,350  INFO      No remaining NaN values after interpolation.
+2026-05-09 13:19:24,184  INFO      ============================================================
+2026-05-09 13:19:24,185  INFO      DengueTransfer-LK  |  Climate Data Fetcher
+2026-05-09 13:19:24,185  INFO      Date range:   2009–2025
+2026-05-09 13:19:24,185  INFO      Districts:    25 configured
+2026-05-09 13:19:24,185  INFO      Parameters:   PRECTOTCORR, T2M_MAX, T2M_MIN, T2M, RH2M, WS2M, ALLSKY_SFC_SW_DWN
+2026-05-09 13:19:24,185  INFO      Lag windows:  [1, 2, 3, 4, 6, 8, 10, 12] weeks
+2026-05-09 13:19:24,186  INFO      ============================================================
+2026-05-09 13:19:24,191  INFO        Fetching Colombo (6.9271, 79.8612)  2009–2025
+2026-05-09 13:19:30,726  INFO        Colombo: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:19:32,883  INFO        Fetching Gampaha (7.0916, 80.0089)  2009–2025
+2026-05-09 13:19:39,167  INFO        Gampaha: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:19:41,324  INFO        Fetching Kalutara (6.5854, 79.9607)  2009–2025
+2026-05-09 13:19:46,354  INFO        Kalutara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:19:48,505  INFO        Fetching Kandy (7.2906, 80.6337)  2009–2025
+2026-05-09 13:19:54,770  INFO        Kandy: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:19:56,917  INFO        Fetching Galle (6.0535, 80.2210)  2009–2025
+2026-05-09 13:20:02,078  INFO        Galle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:04,252  INFO        Fetching Kurunegala (7.4867, 80.3647)  2009–2025
+2026-05-09 13:20:10,134  INFO        Kurunegala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:12,280  INFO        Fetching Ratnapura (6.6828, 80.4125)  2009–2025
+2026-05-09 13:20:19,465  INFO        Ratnapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:21,591  INFO        Fetching Kegalle (7.2513, 80.3464)  2009–2025
+2026-05-09 13:20:26,715  INFO        Kegalle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:28,868  INFO        Fetching Mullaitivu (9.2672, 80.8142)  2009–2025
+2026-05-09 13:20:34,708  INFO        Mullaitivu: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:36,862  INFO        Fetching Mannar (8.9764, 79.9024)  2009–2025
+2026-05-09 13:20:42,437  INFO        Mannar: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:44,594  INFO        Fetching Kilinochchi (9.3803, 80.3770)  2009–2025
+2026-05-09 13:20:50,571  INFO        Kilinochchi: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:20:52,715  INFO        Fetching Vavuniya (8.7514, 80.4964)  2009–2025
+2026-05-09 13:20:58,341  INFO        Vavuniya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:00,469  INFO        Fetching Moneragala (6.8728, 81.3464)  2009–2025
+2026-05-09 13:21:06,355  INFO        Moneragala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:08,503  INFO        Fetching Badulla (6.9934, 81.0550)  2009–2025
+2026-05-09 13:21:15,160  INFO        Badulla: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:17,364  INFO        Fetching Ampara (7.2992, 81.6747)  2009–2025
+2026-05-09 13:21:24,053  INFO        Ampara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:26,269  INFO        Fetching Trincomalee (8.5874, 81.2152)  2009–2025
+2026-05-09 13:21:32,213  INFO        Trincomalee: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:34,387  INFO        Fetching Batticaloa (7.7170, 81.6924)  2009–2025
+2026-05-09 13:21:40,729  INFO        Batticaloa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:42,894  INFO        Fetching Anuradhapura (8.3114, 80.4037)  2009–2025
+2026-05-09 13:21:48,757  INFO        Anuradhapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:50,920  INFO        Fetching Polonnaruwa (7.9403, 81.0188)  2009–2025
+2026-05-09 13:21:57,121  INFO        Polonnaruwa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:21:59,300  INFO        Fetching Puttalam (8.0362, 79.8283)  2009–2025
+2026-05-09 13:22:05,023  INFO        Puttalam: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:07,189  INFO        Fetching Nuwara Eliya (6.9497, 80.7891)  2009–2025
+2026-05-09 13:22:12,431  INFO        Nuwara Eliya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:14,585  INFO        Fetching Matale (7.4675, 80.6234)  2009–2025
+2026-05-09 13:22:20,465  INFO        Matale: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:22,605  INFO        Fetching Hambantota (6.1241, 81.1185)  2009–2025
+2026-05-09 13:22:28,531  INFO        Hambantota: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:30,692  INFO        Fetching Matara (5.9549, 80.5550)  2009–2025
+2026-05-09 13:22:36,400  INFO        Matara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:38,590  INFO        Fetching Jaffna (9.6615, 80.0255)  2009–2025
+2026-05-09 13:22:44,565  INFO        Jaffna: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 13:22:47,937  INFO      Shape: (22200, 67)  |  Districts: 25
+2026-05-09 13:22:47,952  INFO      No remaining NaN values after interpolation.
+2026-05-09 16:27:47,654  INFO      ============================================================
+2026-05-09 16:27:47,654  INFO      DengueTransfer-LK  |  Climate Data Fetcher
+2026-05-09 16:27:47,654  INFO      Date range:   2009–2025
+2026-05-09 16:27:47,655  INFO      Districts:    25 configured
+2026-05-09 16:27:47,655  INFO      Parameters:   PRECTOTCORR, T2M_MAX, T2M_MIN, T2M, RH2M, WS2M, ALLSKY_SFC_SW_DWN
+2026-05-09 16:27:47,655  INFO      Lag windows:  [1, 2, 3, 4, 6, 8, 10, 12] weeks
+2026-05-09 16:27:47,655  INFO      ============================================================
+2026-05-09 16:27:47,661  INFO        Fetching Colombo (6.9271, 79.8612)  2009–2025
+2026-05-09 16:27:53,798  INFO        Colombo: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:27:55,931  INFO        Fetching Gampaha (7.0916, 80.0089)  2009–2025
+2026-05-09 16:28:01,409  INFO        Gampaha: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:03,526  INFO        Fetching Kalutara (6.5854, 79.9607)  2009–2025
+2026-05-09 16:28:09,217  INFO        Kalutara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:11,339  INFO        Fetching Kandy (7.2906, 80.6337)  2009–2025
+2026-05-09 16:28:17,187  INFO        Kandy: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:19,322  INFO        Fetching Galle (6.0535, 80.2210)  2009–2025
+2026-05-09 16:28:26,727  INFO        Galle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:28,905  INFO        Fetching Kurunegala (7.4867, 80.3647)  2009–2025
+2026-05-09 16:28:36,228  INFO        Kurunegala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:38,424  INFO        Fetching Ratnapura (6.6828, 80.4125)  2009–2025
+2026-05-09 16:28:46,632  INFO        Ratnapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:48,811  INFO        Fetching Kegalle (7.2513, 80.3464)  2009–2025
+2026-05-09 16:28:56,397  INFO        Kegalle: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:28:58,641  INFO        Fetching Mullaitivu (9.2672, 80.8142)  2009–2025
+2026-05-09 16:29:06,287  INFO        Mullaitivu: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:08,451  INFO        Fetching Mannar (8.9764, 79.9024)  2009–2025
+2026-05-09 16:29:15,890  INFO        Mannar: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:18,086  INFO        Fetching Kilinochchi (9.3803, 80.3770)  2009–2025
+2026-05-09 16:29:25,113  INFO        Kilinochchi: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:27,247  INFO        Fetching Vavuniya (8.7514, 80.4964)  2009–2025
+2026-05-09 16:29:32,694  INFO        Vavuniya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:34,810  INFO        Fetching Moneragala (6.8728, 81.3464)  2009–2025
+2026-05-09 16:29:42,252  INFO        Moneragala: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:44,427  INFO        Fetching Badulla (6.9934, 81.0550)  2009–2025
+2026-05-09 16:29:50,336  INFO        Badulla: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:29:52,455  INFO        Fetching Ampara (7.2992, 81.6747)  2009–2025
+2026-05-09 16:29:58,333  INFO        Ampara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:00,449  INFO        Fetching Trincomalee (8.5874, 81.2152)  2009–2025
+2026-05-09 16:30:06,178  INFO        Trincomalee: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:08,291  INFO        Fetching Batticaloa (7.7170, 81.6924)  2009–2025
+2026-05-09 16:30:14,207  INFO        Batticaloa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:16,326  INFO        Fetching Anuradhapura (8.3114, 80.4037)  2009–2025
+2026-05-09 16:30:23,533  INFO        Anuradhapura: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:25,758  INFO        Fetching Polonnaruwa (7.9403, 81.0188)  2009–2025
+2026-05-09 16:30:33,160  INFO        Polonnaruwa: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:35,380  INFO        Fetching Puttalam (8.0362, 79.8283)  2009–2025
+2026-05-09 16:30:42,865  INFO        Puttalam: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:45,016  INFO        Fetching Nuwara Eliya (6.9497, 80.7891)  2009–2025
+2026-05-09 16:30:52,636  INFO        Nuwara Eliya: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:30:54,794  INFO        Fetching Matale (7.4675, 80.6234)  2009–2025
+2026-05-09 16:31:01,391  INFO        Matale: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:31:03,510  INFO        Fetching Hambantota (6.1241, 81.1185)  2009–2025
+2026-05-09 16:31:09,416  INFO        Hambantota: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:31:11,534  INFO        Fetching Matara (5.9549, 80.5550)  2009–2025
+2026-05-09 16:31:17,615  INFO        Matara: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:31:19,756  INFO        Fetching Jaffna (9.6615, 80.0255)  2009–2025
+2026-05-09 16:31:25,161  INFO        Jaffna: 6209 daily records, 0 NaN values across all parameters
+2026-05-09 16:31:28,445  INFO      Shape: (22200, 67)  |  Districts: 25
+2026-05-09 16:31:28,460  INFO      No remaining NaN values after interpolation.

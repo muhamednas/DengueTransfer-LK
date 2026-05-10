@@ -1,0 +1,26 @@
+district,tier,Mean_Weekly,Peak_Week,Outbreak_Rate,pop_density_2022,urban_pct_2012
+Colombo,source,193.6,1972,24.9,3750.0,51.7
+Gampaha,source,113.9,2631,24.6,1809.7,34.1
+Kandy,source,74.3,1062,24.8,716.5,14.6
+Kalutara,source,53.9,703,25.1,682.1,14.7
+Kurunegala,source,45.9,681,24.7,367.8,9.2
+Ratnapura,source,43.8,920,24.9,364.0,6.3
+Kegalle,source,37.7,807,24.8,543.4,8.8
+Galle,source,35.0,332,25.1,709.9,17.7
+Badulla,target,18.3,305,24.4,311.8,9.2
+Moneragala,target,11.6,172,23.8,87.4,4.9
+Vavuniya,target,6.2,209,24.4,95.6,15.4
+Mannar,target,4.1,84,22.9,54.1,8.4
+Kilinochchi,target,2.6,52,21.3,102.9,3.9
+Mullaitivu,target,1.9,31,23.1,36.7,2.4
+Ampara,validation,731.6,47159,25.1,160.8,7.0
+Jaffna,validation,50.5,931,24.8,624.4,21.5
+Batticaloa,validation,37.2,384,25.1,201.8,12.1
+Matara,validation,29.0,489,23.9,700.8,13.9
+Puttalam,validation,28.2,394,24.8,271.8,8.8
+Trincomalee,validation,20.7,435,24.9,152.2,19.4
+Matale,validation,19.7,260,25.1,265.9,10.4
+Hambantota,validation,18.0,147,23.7,254.5,8.7
+Anuradhapura,validation,12.5,244,24.2,130.4,8.5
+Polonnaruwa,validation,7.0,123,24.0,130.5,8.4
+Nuwara Eliya,validation,5.7,85,22.9,442.3,5.3

@@ -1,0 +1,43 @@
+{
+  "hidden_size": 64,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "seq_len": 12,
+  "input_size": 24,
+  "features": [
+    "cases_lag1w",
+    "cases_lag2w",
+    "cases_lag3w",
+    "cases_lag4w",
+    "cases_lag6w",
+    "cases_lag8w",
+    "cases_lag12w",
+    "cases_roll_mean_4w",
+    "cases_roll_mean_8w",
+    "cases_roll_std_4w",
+    "rainfall_mm",
+    "temp_mean_c",
+    "humidity_pct",
+    "wind_speed_ms",
+    "rainfall_mm_lag4w",
+    "rainfall_mm_lag8w",
+    "temp_mean_c_lag4w",
+    "week_sin",
+    "week_cos",
+    "month_sin",
+    "month_cos",
+    "sw_monsoon",
+    "ne_monsoon",
+    "pop_density"
+  ],
+  "pretrain_epochs": 80,
+  "finetune_epochs": 60,
+  "train_cutoff": 2022,
+  "lead_times": [
+    1,
+    4,
+    8,
+    12
+  ],
+  "device": "cpu"
+}

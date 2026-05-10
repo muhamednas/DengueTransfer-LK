@@ -1,0 +1,26 @@
+district,tier,province,Total_Cases,Mean_Weekly,Peak_Week,Outbreak_Rate,Coverage_pct,pop_density_2022,urban_pct_2012
+Colombo,source,Western,"171,514",193.6,1972,24.9,886,3750.0,51.7
+Gampaha,source,Western,"100,899",113.9,2631,24.6,886,1809.7,34.1
+Kandy,source,Central,"65,849",74.3,1062,24.8,886,716.5,14.6
+Kalutara,source,Western,"47,715",53.9,703,25.1,886,682.1,14.7
+Kurunegala,source,North Western,"40,689",45.9,681,24.7,886,367.8,9.2
+Ratnapura,source,Sabaragamuwa,"38,834",43.8,920,24.9,886,364.0,6.3
+Kegalle,source,Sabaragamuwa,"33,382",37.7,807,24.8,886,543.4,8.8
+Galle,source,Southern,"30,966",35.0,332,25.1,886,709.9,17.7
+Badulla,target,Uva,"16,247",18.3,305,24.4,886,311.8,9.2
+Moneragala,target,Uva,"10,278",11.6,172,23.8,886,87.4,4.9
+Vavuniya,target,Northern,"5,489",6.2,209,24.4,886,95.6,15.4
+Mannar,target,Northern,"3,610",4.1,84,22.9,886,54.1,8.4
+Kilinochchi,target,Northern,"2,337",2.6,52,21.3,886,102.9,3.9
+Mullaitivu,target,Northern,"1,654",1.9,31,23.1,886,36.7,2.4
+Ampara,validation,Eastern,"648,164",731.6,47159,25.1,886,160.8,7.0
+Jaffna,validation,Northern,"44,772",50.5,931,24.8,886,624.4,21.5
+Batticaloa,validation,Eastern,"32,986",37.2,384,25.1,886,201.8,12.1
+Matara,validation,Southern,"25,651",29.0,489,23.9,886,700.8,13.9
+Puttalam,validation,North Western,"24,955",28.2,394,24.8,886,271.8,8.8
+Trincomalee,validation,Eastern,"18,321",20.7,435,24.9,886,152.2,19.4
+Matale,validation,Central,"17,440",19.7,260,25.1,886,265.9,10.4
+Hambantota,validation,Southern,"15,906",18.0,147,23.7,886,254.5,8.7
+Anuradhapura,validation,North Central,"11,086",12.5,244,24.2,886,130.4,8.5
+Polonnaruwa,validation,North Central,"6,193",7.0,123,24.0,886,130.5,8.4
+Nuwara Eliya,validation,Central,"5,029",5.7,85,22.9,886,442.3,5.3
